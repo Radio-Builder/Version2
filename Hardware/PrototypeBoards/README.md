@@ -16,6 +16,8 @@ You add your own circuit.
 
 All dimensions are in the [mechanical drawing](RadioLab_V3_Prototype_Boards_Mechanical.pdf).
 
+If your module connects to the ESP32, see [ESP32 peripheral connections](../RadioLabESP32_Connections.pdf). It shows which GPIO pins are free to use.
+
 ## Power header pinout
 
 The 1×4 header has a 2.54 mm pitch. It mates with mainboard header J28, J29 or J30.

@@ -11,6 +11,7 @@ Documents, Arduino firmware and KiCad hardware files for the RadioLab modular ra
 | **Build the kit**: assembly instructions, schematics, module guides | [`Docs/`](Docs/) |
 | **Load code** onto the ESP32: radio sketches and tools | [`Firmware/`](Firmware/) |
 | **Design my own module**: KiCad starter boards that fit the mainboard | [`Hardware/PrototypeBoards/`](Hardware/PrototypeBoards/) |
+| **Check which ESP32 pins are used or free** | [ESP32 peripheral connections](Hardware/RadioLabESP32_Connections.pdf) |
 
 ## Repository layout
 
@@ -23,6 +24,7 @@ Firmware/              Arduino sketches for the ESP32
   Tools/               Calibration and test sketches
   Experimental/        DSP and audio experiments: work in progress
 Hardware/
+  RadioLabESP32_Connections.pdf   ESP32 pinout: what each pin connects to, spare GPIO
   PrototypeBoards/     KiCad starter projects for 1-, 2- and 3-slot modules
 ```
 
@@ -30,6 +32,7 @@ Hardware/
 
 - [RadioLab Assembly Instructions V2.1](Docs/RadioLab_Assembly_Instructions_V2.1.pdf)
 - [RadioLab V2 Schematics](Docs/RadioLabV2_Schematics.pdf)
+- [ESP32 peripheral connections](Hardware/RadioLabESP32_Connections.pdf): ESP32-DevKitC pinout showing the pushbuttons, TFT display, encoder, I2C bus and spare GPIO
 - Module guides in [`Docs/Modules/`](Docs/Modules/):
   - [CW Transmitter Module](Docs/Modules/CW%20Transmitter%20Module.docx)
   - [Class AB Audio Amplifier Module](Docs/Modules/Class%20AB%20Audio%20Amplifier%20Module%20-%20Customer%20v1.1.docx)
